@@ -1,0 +1,6 @@
+{
+  "name": "Offcut",
+  "description": "Offcut — стритвир-ателье с 3D-рейлом одежды, корзиной и оформлением заказа.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
